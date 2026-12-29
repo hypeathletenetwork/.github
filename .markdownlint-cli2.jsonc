@@ -1,0 +1,20 @@
+// Markdown lint: Google Markdown style guide (ATX headings, one H1,
+// 80-column wrap outside code/tables, fenced code with a language).
+{
+  "config": {
+    "default": true,
+    "heading-style": {"style": "atx"},
+    "line-length": {"line_length": 80, "code_blocks": false, "tables": false},
+    "ul-style": {"style": "dash"},
+    // Google style: "1.  Item" (two spaces) and 4-space nested indents.
+    "list-marker-space": {"ol_single": 2, "ol_multi": 2, "ul_single": 1, "ul_multi": 1},
+    "ul-indent": {"indent": 4},
+    "code-block-style": {"style": "fenced"},
+    "fenced-code-language": true,
+    // The Google guide doesn't ask for aligned table pipes, and aligning them
+    // makes every edit to a table rewrite the whole table.
+    "table-column-style": false
+  },
+  "globs": ["**/*.md"],
+  "ignores": ["**/node_modules/**"]
+}

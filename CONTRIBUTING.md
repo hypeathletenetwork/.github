@@ -16,16 +16,20 @@ How changes are made, for everyone who works in these repositories.
 - Branch as `HAM-<n>/short-slug`.
 - Write commits in Conventional Commits form with the key after the scope, for
   example `fix(chat): HAM-123 refuse an empty message id`.
+- Do not add an AI tool's co-author trailer or "Generated with" line to a
+  commit message or a pull request.
+- Check the repository's own instructions for which branch to target.
 - Keep a change to what the ticket needs. Do not mix in unrelated refactors.
 - Run the repository's lint and tests before you open a pull request.
 
 ## Opening the pull request
 
 - Title it `HAM-<n> - Sentence-case summary`.
-- Fill in the template. It ends with what you verified and a list of what
-  still needs checking, with an owner for each item.
-- After it merges, move the ticket on the same day: Ready For QA if it is
-  merged but not yet verified, Done only when the checks are finished.
+- Fill in the template: the intent, the acceptance criteria, the evidence and
+  what still needs checking, with an owner for each item.
+- Some repositories move the ticket for you on merge and release. Where they
+  don't, move it on the same day it merges: Ready For QA if it is not yet
+  verified, Done only when the checks are finished.
 
 ## Secrets and personal data
 
