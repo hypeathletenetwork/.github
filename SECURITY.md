@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-If you have found a security problem, please email **privacy@hypeapp.world**.
+If you have found a security problem, please email **<privacy@hypeapp.world>**.
 Do not open a public issue or discuss it in public.
 
 Tell us what you found, where, how to reproduce it, and what you think the
